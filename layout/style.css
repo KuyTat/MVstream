@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-size: 30px;
+}
+.container {
+  width: 80%;
+  height: auto;
+  padding: 20px;
+  background-color: rgb(226, 75, 75);
+  margin: auto;
+}
+.top-box {
+  width: 100%;
+  height: auto;
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  width: 100%;
+  height: 80px;
+  background-color: rgb(23, 37, 196);
+}
+.menu {
+  width: 100%;
+  height: 80px;
+  background-color: rgb(186, 45, 132);
+}
+.cover {
+  width: 100%;
+  height: 200px;
+  background-color: rgb(229, 200, 34);
+  margin-top: 10px;
+}
+.content-box {
+  width: 100%;
+  height: auto;
+  /* background-color: chartreuse; */
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.contain {
+  width: 69%;
+  height: 250px;
+  background-color: rgb(136, 103, 226);
+}
+.adv {
+  width: 30%;
+  height: 250px;
+  background-color: rgb(142, 115, 195);
+}
+.other-box {
+  width: 100%;
+  height: auto;
+  /* background-color: aqua; */
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.other {
+  width: 24%;
+  height: 200px;
+  background-color: rgb(117, 227, 115);
+}
+.footer {
+  width: 100%;
+  height: 150px;
+  background-color: rgb(79, 36, 45);
+  margin-top: 10px;
+}
+/* tablet */
+@media (max-width: 1279px) and (min-width: 481px) {
+  .top-box {
+    flex-direction: column;
+  }
+  .logo {
+    width: 100%;
+  }
+  .menu {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .content-box {
+    flex-direction: column;
+  }
+  .contain {
+    width: 100%;
+  }
+  .adv {
+    width: 100%;
+    height: 150px;
+    margin-top: 10px;
+  }
+  .other-box {
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+  }
+  .other {
+    width: 49%;
+    margin-top: 10px;
+  }
+}
+/* Phone */
+@media (max-width: 478px) {
+  .top-box {
+    flex-direction: column;
+  }
+  .logo {
+    width: 100%;
+  }
+  .menu {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .cover {
+    width: 100%;
+    height: 150px;
+  }
+  .content-box {
+    flex-direction: column;
+  }
+  .contain {
+    width: 100%;
+    height: 200px;
+  }
+  .adv {
+    width: 100%;
+    height: 100px;
+    margin-top: 10px;
+  }
+  .other-box {
+    flex-direction: column;
+  }
+  .other {
+    width: 100%;
+    height: 100px;
+    margin-top: 5px;
+  }
+}
